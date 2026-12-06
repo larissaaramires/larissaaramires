@@ -3,14 +3,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=230&section=header&text=LARISSA%20RAMIRES&fontSize=48&fontColor=F4F7FB&fontAlignY=38&desc=DESENVOLVIMENTO%20DE%20SISTEMAS&descSize=17&descColor=A9C8EB&descAlignY=60"/>
+<img width="100%" src="https://raw.githubusercontent.com/larissaaramires/larissaaramires/main/assets/header.svg" alt="Larissa Ramires - Desenvolvimento de Sistemas"/>
 
 <br>
-
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1000&color=315B87&center=true&vCenter=true&width=500&lines=Transformando+ideias+em+projetos;Aprendendo+evoluindo+um+c%C3%B3digo+de+cada+vez;Tecnologia+%7C+Criatividade+%7C+Inova%C3%A7%C3%A3o"/>
 
 <br><br>
-
 <a href="#sobre-mim">SOBRE MIM</a> &nbsp; • &nbsp;
 <a href="#projetos">PROJETOS</a> &nbsp; • &nbsp;
 <a href="#tecnologias">TECNOLOGIAS</a> &nbsp; • &nbsp;
@@ -24,7 +22,6 @@
 <!-- ==================== SOBRE MIM ==================== -->
 
 <a id="sobre-mim"></a>
-
 ## 01. Sobre mim
 
 Olá! Sou estudante de **Desenvolvimento de Sistemas**, interessada em tecnologia, programação e criação de soluções digitais.
@@ -34,7 +31,6 @@ Atualmente, estou construindo minha trajetória na área de TI por meio dos estu
 **Meu objetivo é continuar evoluindo como desenvolvedora, construindo projetos que unam criatividade, tecnologia e propósito.**
 
 <br>
-
 <div align="center">
 
 <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO%20DE%20SISTEMAS-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
@@ -47,7 +43,6 @@ Atualmente, estou construindo minha trajetória na área de TI por meio dos estu
 <!-- ==================== PROJETOS ==================== -->
 
 <a id="projetos"></a>
-
 ## 02. Projetos em destaque
 
 Projetos que representam minha evolução e meus aprendizados na programação.
@@ -124,7 +119,6 @@ Espaço reservado para projetos futuros, experimentos e novas soluções desenvo
 Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 
 <div align="center">
-
 ### Desenvolvimento web
 
 <img src="https://img.shields.io/badge/HTML5-0B1930?style=for-the-badge&logo=html5&logoColor=A9C8EB"/>
@@ -138,7 +132,6 @@ Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 <img src="https://img.shields.io/badge/JAVA-0B1930?style=for-the-badge&logo=openjdk&logoColor=A9C8EB"/>
 
 <br><br>
-
 ### Ferramentas
 
 <img src="https://img.shields.io/badge/GIT-0B1930?style=for-the-badge&logo=git&logoColor=A9C8EB"/>
@@ -152,7 +145,6 @@ Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 <!-- ==================== JORNADA ==================== -->
 
 <a id="jornada"></a>
-
 ## 04. Minha jornada
 
 Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou construindo minha base na programação e buscando ampliar meus conhecimentos continuamente.
@@ -170,9 +162,7 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 </div>
 
 ---
-
 <!-- ==================== GITHUB ==================== -->
-
 ## 05. Meu GitHub
 
 <div align="center">
@@ -184,7 +174,6 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaaramires&layout=compact&hide_border=true&bg_color=0B1930&title_color=A9C8EB&text_color=F4F7FB"/>
 
 <br><br>
-
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=larissaaramires&bg_color=0B1930&color=F4F7FB&line=75A5D8&point=A9C8EB&area=true&hide_border=true&custom_title=Minha%20atividade%20no%20GitHub"/>
 
 </div>
@@ -194,7 +183,6 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 <!-- ==================== CONTATO ==================== -->
 
 <a id="contato"></a>
-
 ## 06. Contato
 
 <div align="center">
@@ -212,7 +200,6 @@ Estou sempre aberta a aprender, compartilhar ideias e conhecer novas oportunidad
 **Transformando curiosidade em conhecimento e ideias em projetos.**
 
 <br>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=85&section=footer&text=SEMPRE%20APRENDENDO.%20SEMPRE%20EVOLUINDO.&fontSize=16&fontColor=F4F7FB"/>
 
 </div>

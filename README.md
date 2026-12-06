@@ -1,178 +1,147 @@
 
-<!-- ========================= -->
-<!--       HEADER              -->
-<!-- ========================= -->
-
+<!-- CABEÇALHO -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=180&section=header&text=LARISSA%20RAMIRES&fontSize=42&fontColor=F4F7FB&fontAlignY=45&desc=DESENVOLVIMENTO%20DE%20SISTEMAS&descSize=14&descColor=A9C8EB&descAlignY=68"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=8&section=header"/>
 
 <br>
 
-[ SOBRE MIM ](#sobre-mim) •
-[ TECNOLOGIAS ](#tecnologias) •
-[ PROJETOS ](#projetos) •
-[ JORNADA ](#minha-jornada) •
-[ CONTATO ](#contato)
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=16&duration=3000&pause=1000&color=A9C8EB&center=true&vCenter=true&width=500&lines=OL%C3%81%2C+MUNDO!+EU+SOU"/>
+
+# <span style="color:#A9C8EB">LARISSA</span> RAMIRES.
+
+### DESENVOLVEDORA EM FORMAÇÃO
+
+**Tecnologia · Criatividade · Desenvolvimento**
 
 <br>
 
-`transformando ideias em código_`
+[ SOBRE MIM ](#-sobre-mim) · [ PROJETOS ](#-projetos-em-destaque) · [ TECNOLOGIAS ](#-tecnologias) · [ PRÓXIMOS PASSOS ](#-próximos-passos)
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=2&section=header"/>
 
 </div>
 
 ---
 
-<!-- ========================= -->
-<!--       ABOUT               -->
-<!-- ========================= -->
+## 01. SOBRE MIM
 
-## <img src="https://img.shields.io/badge/01-142B4A?style=flat-square" /> SOBRE MIM
+Olá! Sou estudante de **Desenvolvimento de Sistemas**, interessada em tecnologia, programação e criação de soluções digitais.
 
-Olá! Eu sou **Larissa Ramires**.
+Estou construindo minha jornada na área de TI, desenvolvendo projetos acadêmicos e explorando novas ferramentas e linguagens.
 
-Sou estudante de Desenvolvimento de Sistemas no SENAI e aluna do SESI, interessada por tecnologia, programação e inovação.
-
-Gosto de transformar ideias em projetos, explorar novas ferramentas e desenvolver soluções que possam fazer a diferença.
-
-Atualmente, estou construindo minha jornada na programação, aprimorando meus conhecimentos e buscando novos desafios.
-
-- 🎓 Estudante de Desenvolvimento de Sistemas
-- 💻 Interesse em desenvolvimento web e programação
-- 📚 Sempre aprendendo algo novo
-- 🚀 Construindo projetos e experiências
+> Transformando curiosidade em conhecimento e ideias em projetos.
 
 ---
 
-<!-- ========================= -->
-<!--       TECHNOLOGIES        -->
-<!-- ========================= -->
+## 02. PROJETOS EM DESTAQUE
 
-## <img src="https://img.shields.io/badge/02-142B4A?style=flat-square" /> TECNOLOGIAS
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Tecnologias que fazem parte dos meus estudos e projetos:
+### WasteWise
+
+**Gestão sustentável de resíduos**
+
+Projeto voltado à conscientização ambiental, facilitando o acesso a informações sobre descarte correto e ecopontos.
+
+[ Acessar projeto → ](https://larissaaramires.github.io/WasteWise/)
+
+</td>
+<td width="50%" valign="top">
+
+### SmartCoffee
+
+**Tecnologia para cafeterias**
+
+Projeto acadêmico que busca modernizar e otimizar processos de uma cafeteria por meio da tecnologia.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Garage Prime
+
+**Projeto em desenvolvimento**
+
+Novo projeto acadêmico na área automotiva. Em breve, mais detalhes!
+
+</td>
+<td width="50%" valign="top">
+
+### Novas ideias
+
+**Em construção**
+
+Sempre explorando novas possibilidades e desenvolvendo projetos para colocar meus conhecimentos em prática.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03. TECNOLOGIAS
+
+Tecnologias que fazem parte dos meus estudos e da minha jornada de aprendizado:
 
 <div align="center">
 
-### Linguagens e desenvolvimento
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=light" />
-
-### Ferramentas
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" />
+![HTML5](https://img.shields.io/badge/HTML5-0B1930?style=for-the-badge&logo=html5&logoColor=A9C8EB)
+![CSS3](https://img.shields.io/badge/CSS3-142B4A?style=for-the-badge&logo=css3&logoColor=A9C8EB)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1930?style=for-the-badge&logo=javascript&logoColor=A9C8EB)
+![Java](https://img.shields.io/badge/Java-142B4A?style=for-the-badge&logo=openjdk&logoColor=A9C8EB)
+![Git](https://img.shields.io/badge/Git-0B1930?style=for-the-badge&logo=git&logoColor=A9C8EB)
+![GitHub](https://img.shields.io/badge/GitHub-142B4A?style=for-the-badge&logo=github&logoColor=A9C8EB)
 
 </div>
 
 ---
 
-<!-- ========================= -->
-<!--       PROJECTS            -->
-<!-- ========================= -->
+## 04. PRÓXIMOS PASSOS
 
-## <img src="https://img.shields.io/badge/03-142B4A?style=flat-square" /> PROJETOS
+Minha jornada está só começando. Estes são alguns dos meus próximos objetivos:
 
-Projetos acadêmicos e práticos desenvolvidos durante minha jornada de aprendizagem.
-
-### 🌱 WasteWise
-
-**Gestão Sustentável e Pontual de Resíduos**
-
-Website desenvolvido com foco na conscientização ambiental, descarte correto de resíduos, reciclagem e localização de ecopontos.
-
-[![Acessar projeto](https://img.shields.io/badge/VER%20PROJETO-142B4A?style=for-the-badge)](https://larissaaramires.github.io/WasteWise/)
-
-### ☕ SmartCoffee
-
-**Tecnologia e inovação para cafeterias**
-
-Projeto acadêmico desenvolvido no SENAI, com a proposta de utilizar tecnologia para modernizar processos e proporcionar mais praticidade e eficiência.
-
-### 💻 Projetos de aprendizagem
-
-Repositórios com atividades, exercícios e conteúdos desenvolvidos durante meus estudos de programação.
-
-[![Meus repositórios](https://img.shields.io/badge/EXPLORAR%20REPOSITÓRIOS-142B4A?style=for-the-badge)](https://github.com/larissaaramires?tab=repositories)
+- [ ] Aprimorar meus conhecimentos em JavaScript.
+- [ ] Aprender desenvolvimento back-end.
+- [ ] Aprofundar meus conhecimentos em Java.
+- [ ] Desenvolver novos projetos.
+- [ ] Explorar novas tecnologias.
 
 ---
 
-<!-- ========================= -->
-<!--       JOURNEY             -->
-<!-- ========================= -->
-
-## <img src="https://img.shields.io/badge/04-142B4A?style=flat-square" /> MINHA JORNADA
-
-```text
-2026  ──  Desenvolvimento de Sistemas
-          │
-          ├── Fundamentos da programação
-          ├── Desenvolvimento web
-          ├── Projetos acadêmicos
-          └── Prática com diferentes tecnologias
-
-NEXT  ──  Novos conhecimentos
-          │
-          ├── Aprimorar JavaScript
-          ├── Explorar desenvolvimento back-end
-          ├── Aprender banco de dados
-          └── Desenvolver aplicações completas
-```
-
----
-
-<!-- ========================= -->
-<!--       ROADMAP             -->
-<!-- ========================= -->
-
-## <img src="https://img.shields.io/badge/05-142B4A?style=flat-square" /> PRÓXIMOS PASSOS
-
-Meu espaço para registrar objetivos e acompanhar minha evolução.
-
-- [x] Iniciar minha jornada na programação
-- [x] Desenvolver projetos acadêmicos
-- [ ] Aprofundar conhecimentos em JavaScript
-- [ ] Aprender desenvolvimento back-end
-- [ ] Estudar banco de dados
-- [ ] Desenvolver aplicações completas
-- [ ] Construir um portfólio profissional
-- [ ] Explorar novas tecnologias
-
-`progress: always learning...`
-
----
-
-<!-- ========================= -->
-<!--       GITHUB STATS        -->
-<!-- ========================= -->
-
-## <img src="https://img.shields.io/badge/06-142B4A?style=flat-square" /> GITHUB STATS
+## 05. ATIVIDADE NO GITHUB
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=larissaaramires&show_icons=true&hide_border=true&bg_color=0B1930&title_color=A9C8EB&icon_color=6E9CCB&text_color=F4F7FB&locale=pt-br"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=larissaaramires&show_icons=true&hide_border=true&bg_color=0B1930&title_color=A9C8EB&icon_color=315B87&text_color=F4F7FB&include_all_commits=true"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaaramires&layout=compact&hide_border=true&bg_color=0B1930&title_color=A9C8EB&text_color=F4F7FB"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaaramires&layout=compact&hide_border=true&bg_color=0B1930&title_color=A9C8EB&text_color=F4F7FB"/>
+
+<br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=larissaaramires&hide_border=true&background=0B1930&ring=A9C8EB&fire=315B87&currStreakLabel=A9C8EB&sideLabels=F4F7FB&dates=F4F7FB&currStreakNum=F4F7FB&sideNums=F4F7FB"/>
 
 </div>
 
 ---
 
-<!-- ========================= -->
-<!--       CONTACT             -->
-<!-- ========================= -->
-
-## <img src="https://img.shields.io/badge/07-142B4A?style=flat-square" /> CONTATO
+## 06. CONTATO
 
 <div align="center">
 
-Vamos conectar?
+Vamos trocar ideias e compartilhar conhecimento!
 
-<a href="https://github.com/larissaaramires">
-<img src="https://img.shields.io/badge/GitHub-0B1930?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Larissa_Ramires-0B1930?style=for-the-badge&logo=github&logoColor=A9C8EB)](https://github.com/larissaaramires)
 
-<br><br>
+<br>
 
-<sub>© 2026 Larissa Ramires | Desenvolvendo meu futuro, uma linha de código por vez.</sub>
+**SEMPRE APRENDENDO. SEMPRE EVOLUINDO.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=8&section=footer"/>
 
 </div>

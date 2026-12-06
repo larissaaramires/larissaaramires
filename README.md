@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**larissaaramires/larissaaramires** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# LARISSA RAMIRES
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### DESENVOLVIMENTO DE SISTEMAS // TECNOLOGIA
+
+`transformando ideias em código_`
+
+[![Portfolio](https://img.shields.io/badge/PORTFÓLIO-0B1930?style=for-the-badge)](#projetos)
+[![Tecnologias](https://img.shields.io/badge/TECNOLOGIAS-142B4A?style=for-the-badge)](#tecnologias)
+[![Contato](https://img.shields.io/badge/CONTATO-315B87?style=for-the-badge)](#contato)
+
+</div>
+
+---
+
+## // SOBRE MIM
+
+Olá! Eu sou a Larissa.
+
+Estudante de Desenvolvimento de Sistemas, apaixonada por tecnologia, inovação e desenvolvimento de soluções.
+
+Estou construindo minha trajetória por meio de estudos, projetos acadêmicos e experiências práticas de programação.
+

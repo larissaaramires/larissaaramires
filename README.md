@@ -81,7 +81,9 @@ Projeto acadêmico que busca modernizar e otimizar processos de uma cafeteria po
 
 <br>
 
-<img src="https://img.shields.io/badge/PROJETO%20ACADÊMICO-142B4A?style=for-the-badge&logoColor=white"/>
+<a href="https://larissaaramires.github.io/SmartCoffee/">
+<img src="https://img.shields.io/badge/VER%20PROJETO-0B1930?style=for-the-badge&logo=github&logoColor=A9C8EB"/>
+</a>
 
 </td>
 </tr>
@@ -220,4 +222,3 @@ Estou sempre aberta a aprender, compartilhar ideias e conhecer novas oportunidad
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=85&section=footer&text=SEMPRE%20APRENDENDO.%20SEMPRE%20EVOLUINDO.&fontSize=16&fontColor=F4F7FB"/>
 
 </div>
-

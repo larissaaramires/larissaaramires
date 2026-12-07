@@ -1,206 +1,63 @@
 
-<!-- ==================== CABEÇALHO ==================== -->
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/larissaaramires/larissaaramires/main/assets/header.svg" alt="Larissa Ramires - Desenvolvimento de Sistemas"/>
-
-<br>
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1000&color=315B87&center=true&vCenter=true&width=500&lines=Transformando+ideias+em+projetos;Aprendendo+evoluindo+um+c%C3%B3digo+de+cada+vez;Tecnologia+%7C+Criatividade+%7C+Inova%C3%A7%C3%A3o"/>
-
-<br><br>
-<a href="#sobre-mim">SOBRE MIM</a> &nbsp; • &nbsp;
-<a href="#projetos">PROJETOS</a> &nbsp; • &nbsp;
-<a href="#tecnologias">TECNOLOGIAS</a> &nbsp; • &nbsp;
-<a href="#jornada">MINHA JORNADA</a> &nbsp; • &nbsp;
-<a href="#contato">CONTATO</a>
-
-</div>
-
-<br>
-
-<!-- ==================== SOBRE MIM ==================== -->
-
-<a id="sobre-mim"></a>
-## 01. Sobre mim
-
-Olá! Sou estudante de **Desenvolvimento de Sistemas**, interessada em tecnologia, programação e criação de soluções digitais.
-
-Atualmente, estou construindo minha trajetória na área de TI por meio dos estudos e de projetos acadêmicos. Gosto de transformar ideias em experiências digitais e aprender novas ferramentas durante cada desenvolvimento.
-
-**Meu objetivo é continuar evoluindo como desenvolvedora, construindo projetos que unam criatividade, tecnologia e propósito.**
-
-<br>
-<div align="center">
-
-<img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO%20DE%20SISTEMAS-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
-<img src="https://img.shields.io/badge/STATUS-EM%20APRENDIZADO-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
-
-</div>
-
----
-
-<!-- ==================== PROJETOS ==================== -->
-
-<a id="projetos"></a>
-## 02. Projetos em destaque
-
-Projetos que representam minha evolução e meus aprendizados na programação.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01. WasteWise
-
-**Gestão sustentável de resíduos**
-
-Uma plataforma voltada à conscientização ambiental, com informações sobre descarte correto, categorias de resíduos e ecopontos.
-
-<br>
-
-<a href="https://larissaaramires.github.io/WasteWise/">
-<img src="https://img.shields.io/badge/VER%20PROJETO-0B1930?style=for-the-badge&logo=github&logoColor=A9C8EB"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 02. SmartCoffee
-
-**Tecnologia para cafeterias**
-
-Projeto acadêmico que busca modernizar e otimizar processos de uma cafeteria por meio de soluções tecnológicas.
-
-<br>
-
-<img src="https://img.shields.io/badge/PROJETO%20ACADÊMICO-142B4A?style=for-the-badge&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03. Garage Prime
-
-**Tecnologia no setor automotivo**
-
-Novo projeto acadêmico em desenvolvimento. Em breve, mais informações sobre essa experiência!
-
-<br>
-
-<img src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-142B4A?style=for-the-badge&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-### 04. Próximos projetos
-
-**Novas ideias em construção**
-
-Espaço reservado para projetos futuros, experimentos e novas soluções desenvolvidas durante minha jornada.
-
-<br>
-
-<img src="https://img.shields.io/badge/EM%20BREVE-142B4A?style=for-the-badge&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ==================== TECNOLOGIAS ==================== -->
-
-<a id="tecnologias"></a>
-
-## 03. Tecnologias
-
-Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
-
-<div align="center">
-### Desenvolvimento web
-
-<img src="https://img.shields.io/badge/HTML5-0B1930?style=for-the-badge&logo=html5&logoColor=A9C8EB"/>
-<img src="https://img.shields.io/badge/CSS3-0B1930?style=for-the-badge&logo=css3&logoColor=A9C8EB"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-0B1930?style=for-the-badge&logo=javascript&logoColor=A9C8EB"/>
-
-<br><br>
-
-### Programação
-
-<img src="https://img.shields.io/badge/JAVA-0B1930?style=for-the-badge&logo=openjdk&logoColor=A9C8EB"/>
-
-<br><br>
-### Ferramentas
-
-<img src="https://img.shields.io/badge/GIT-0B1930?style=for-the-badge&logo=git&logoColor=A9C8EB"/>
-<img src="https://img.shields.io/badge/GITHUB-0B1930?style=for-the-badge&logo=github&logoColor=A9C8EB"/>
-<img src="https://img.shields.io/badge/VS%20CODE-0B1930?style=for-the-badge&logo=visualstudiocode&logoColor=A9C8EB"/>
-
-</div>
-
----
-
-<!-- ==================== JORNADA ==================== -->
-
-<a id="jornada"></a>
-## 04. Minha jornada
-
-Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou construindo minha base na programação e buscando ampliar meus conhecimentos continuamente.
-
-<div align="center">
-
-| Objetivo | Progresso |
-|:--|:--|
-| Aprimorar JavaScript | Em andamento |
-| Aprofundar Java | Em andamento |
-| Aprender desenvolvimento back-end | Próximo passo |
-| Desenvolver novos projetos | Contínuo |
-| Explorar novas tecnologias | Contínuo |
-
-</div>
-
----
-<!-- ==================== GITHUB ==================== -->
-## 05. Meu GitHub
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=larissaaramires&show_icons=true&hide_border=true&bg_color=0B1930&title_color=A9C8EB&icon_color=75A5D8&text_color=F4F7FB&include_all_commits=true&rank_icon=github"/>
-
-<br><br>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaaramires&layout=compact&hide_border=true&bg_color=0B1930&title_color=A9C8EB&text_color=F4F7FB"/>
-
-<br><br>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=larissaaramires&bg_color=0B1930&color=F4F7FB&line=75A5D8&point=A9C8EB&area=true&hide_border=true&custom_title=Minha%20atividade%20no%20GitHub"/>
-
-</div>
-
----
-
-<!-- ==================== CONTATO ==================== -->
-
-<a id="contato"></a>
-## 06. Contato
-
-<div align="center">
-
-Estou sempre aberta a aprender, compartilhar ideias e conhecer novas oportunidades na tecnologia.
-
-<br>
-
-<a href="https://github.com/larissaaramires">
-<img src="https://img.shields.io/badge/GITHUB-LARISSA%20RAMIRES-0B1930?style=for-the-badge&logo=github&logoColor=A9C8EB"/>
-</a>
-
-<br><br>
-
-**Transformando curiosidade em conhecimento e ideias em projetos.**
-
-<br>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=85&section=footer&text=SEMPRE%20APRENDENDO.%20SEMPRE%20EVOLUINDO.&fontSize=16&fontColor=F4F7FB"/>
-
-</div>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1930"/>
+      <stop offset="55%" stop-color="#142B4A"/>
+      <stop offset="100%" stop-color="#0B1930"/>
+    </linearGradient>
+
+    <radialGradient id="luz">
+      <stop offset="0%" stop-color="#315B87" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#0B1930" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="texto" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#75C8FF"/>
+      <stop offset="50%" stop-color="#D8F1FF"/>
+      <stop offset="100%" stop-color="#75C8FF"/>
+    </linearGradient>
+
+    <filter id="brilho" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="260" rx="8" fill="url(#fundo)"/>
+  <ellipse cx="500" cy="130" rx="480" ry="150" fill="url(#luz)"/>
+
+  <g stroke="#75A5D8" stroke-opacity=".35" fill="none" stroke-width="2">
+    <path d="M0 45 H150 L195 90 H270"/>
+    <path d="M1000 50 H850 L805 95 H730"/>
+    <path d="M0 210 H130 L175 165 H230"/>
+    <path d="M1000 215 H870 L825 170 H770"/>
+    <path d="M80 0 V55 M920 0 V55"/>
+  </g>
+
+  <g fill="#A9C8EB">
+    <circle cx="150" cy="45" r="3"/>
+    <circle cx="850" cy="50" r="3"/>
+    <circle cx="130" cy="210" r="3"/>
+    <circle cx="870" cy="215" r="3"/>
+  </g>
+
+  <text x="500" y="105" text-anchor="middle" fill="#A9C8EB"
+        font-family="Arial, sans-serif" font-size="17" letter-spacing="7">
+    OLÁ, MUNDO! EU SOU
+  </text>
+
+  <text x="500" y="175" text-anchor="middle" fill="url(#texto)"
+        font-family="Arial, sans-serif" font-size="65"
+        font-weight="bold" letter-spacing="2" filter="url(#brilho)">
+    LARISSA RAMIRES
+  </text>
+
+  <text x="500" y="220" text-anchor="middle" fill="#A9C8EB"
+        font-family="Arial, sans-serif" font-size="16" letter-spacing="5">
+    DESENVOLVIMENTO DE SISTEMAS
+  </text>
+</svg>

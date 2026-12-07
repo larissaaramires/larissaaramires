@@ -3,14 +3,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/larissaaramires/larissaaramires/main/assets/header.svg" alt="Larissa Ramires - Desenvolvimento de Sistemas"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=230&section=header&text=LARISSA%20RAMIRES&fontSize=48&fontColor=F4F7FB&fontAlignY=38&desc=DESENVOLVIMENTO%20DE%20SISTEMAS&descSize=17&descColor=A9C8EB&descAlignY=60"/>
 
 <br>
-
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1000&color=315B87&center=true&vCenter=true&width=500&lines=Transformando+ideias+em+projetos;Aprendendo+evoluindo+um+c%C3%B3digo+de+cada+vez;Tecnologia+%7C+Criatividade+%7C+Inova%C3%A7%C3%A3o"/>
 
 <br><br>
-
 <a href="#sobre-mim">SOBRE MIM</a> &nbsp; • &nbsp;
 <a href="#projetos">PROJETOS</a> &nbsp; • &nbsp;
 <a href="#tecnologias">TECNOLOGIAS</a> &nbsp; • &nbsp;
@@ -24,7 +22,6 @@
 <!-- ==================== SOBRE MIM ==================== -->
 
 <a id="sobre-mim"></a>
-
 ## 01. Sobre mim
 
 Olá! Sou estudante de **Desenvolvimento de Sistemas**, interessada em tecnologia, programação e criação de soluções digitais.
@@ -34,11 +31,9 @@ Atualmente, estou construindo minha trajetória na área de TI por meio dos estu
 **Meu objetivo é continuar evoluindo como desenvolvedora, construindo projetos que unam criatividade, tecnologia e propósito.**
 
 <br>
-
 <div align="center">
 
 <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO%20DE%20SISTEMAS-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
-
 <img src="https://img.shields.io/badge/STATUS-EM%20APRENDIZADO-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
 
 </div>
@@ -48,7 +43,6 @@ Atualmente, estou construindo minha trajetória na área de TI por meio dos estu
 <!-- ==================== PROJETOS ==================== -->
 
 <a id="projetos"></a>
-
 ## 02. Projetos em destaque
 
 Projetos que representam minha evolução e meus aprendizados na programação.
@@ -70,7 +64,6 @@ Uma plataforma voltada à conscientização ambiental, com informações sobre d
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
 ### 02. SmartCoffee
@@ -87,7 +80,6 @@ Projeto acadêmico que busca modernizar e otimizar processos de uma cafeteria po
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -102,7 +94,6 @@ Novo projeto acadêmico em desenvolvimento. Em breve, mais informações sobre e
 <img src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-142B4A?style=for-the-badge&logoColor=white"/>
 
 </td>
-
 <td width="50%" valign="top">
 
 ### 04. Próximos projetos
@@ -144,7 +135,6 @@ Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 <img src="https://img.shields.io/badge/JAVA-0B1930?style=for-the-badge&logo=openjdk&logoColor=A9C8EB"/>
 
 <br><br>
-
 ### Ferramentas
 
 <img src="https://img.shields.io/badge/GIT-0B1930?style=for-the-badge&logo=git&logoColor=A9C8EB"/>
@@ -158,7 +148,6 @@ Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 <!-- ==================== JORNADA ==================== -->
 
 <a id="jornada"></a>
-
 ## 04. Minha jornada
 
 Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou construindo minha base na programação e buscando ampliar meus conhecimentos continuamente.
@@ -183,15 +172,16 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=larissaaramires&show_icons=true&hide_border=true&bg_color=0B1930&title_color=A9C8EB&icon_color=75A5D8&text_color=F4F7FB&include_all_commits=true&rank_icon=github"/>
+<!-- Resumo do perfil e contribuições -->
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=larissaaramires&theme=github_dark"/>
 
 <br><br>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaaramires&layout=compact&hide_border=true&bg_color=0B1930&title_color=A9C8EB&text_color=F4F7FB"/>
+<!-- Estatísticas -->
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=larissaaramires&theme=github_dark"/>
 
-<br><br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=larissaaramires&bg_color=0B1930&color=F4F7FB&line=75A5D8&point=A9C8EB&area=true&hide_border=true&custom_title=Minha%20atividade%20no%20GitHub"/>
+<!-- Linguagens mais utilizadas -->
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=larissaaramires&theme=github_dark"/>
 
 </div>
 
@@ -200,7 +190,6 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 <!-- ==================== CONTATO ==================== -->
 
 <a id="contato"></a>
-
 ## 06. Contato
 
 <div align="center">
@@ -218,7 +207,6 @@ Estou sempre aberta a aprender, compartilhar ideias e conhecer novas oportunidad
 **Transformando curiosidade em conhecimento e ideias em projetos.**
 
 <br>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=85&section=footer&text=SEMPRE%20APRENDENDO.%20SEMPRE%20EVOLUINDO.&fontSize=16&fontColor=F4F7FB"/>
 
 </div>

@@ -3,16 +3,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=230&section=header&text=LARISSA%20RAMIRES&fontSize=48&fontColor=F4F7FB&fontAlignY=38&desc=DESENVOLVIMENTO%20DE%20SISTEMAS&descSize=17&descColor=A9C8EB&descAlignY=60"/>
+<img width="100%" src="https://raw.githubusercontent.com/larissaaramires/larissaaramires/main/assets/header.svg" alt="Larissa Ramires - Desenvolvimento de Sistemas"/>
 
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1000&color=315B87&center=true&vCenter=true&width=500&lines=Transformando+ideias+em+projetos;Aprendendo+evoluindo+um+c%C3%B3digo+de+cada+vez;Tecnologia+%7C+Criatividade+%7C+Inova%C3%A7%C3%A3o"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1000&color=75A5D8&center=true&vCenter=true&width=550&lines=Transformando+ideias+em+projetos;Aprendendo+evoluindo+um+c%C3%B3digo+de+cada+vez;Tecnologia+%7C+Criatividade+%7C+Inova%C3%A7%C3%A3o"/>
 
 <br><br>
+
 <a href="#sobre-mim">SOBRE MIM</a> &nbsp; • &nbsp;
 <a href="#projetos">PROJETOS</a> &nbsp; • &nbsp;
 <a href="#tecnologias">TECNOLOGIAS</a> &nbsp; • &nbsp;
 <a href="#jornada">MINHA JORNADA</a> &nbsp; • &nbsp;
+<a href="#areas">ÁREAS DE INTERESSE</a> &nbsp; • &nbsp;
 <a href="#contato">CONTATO</a>
 
 </div>
@@ -22,6 +25,7 @@
 <!-- ==================== SOBRE MIM ==================== -->
 
 <a id="sobre-mim"></a>
+
 ## 01. Sobre mim
 
 Olá! Sou estudante de **Desenvolvimento de Sistemas**, interessada em tecnologia, programação e criação de soluções digitais.
@@ -31,9 +35,11 @@ Atualmente, estou construindo minha trajetória na área de TI por meio dos estu
 **Meu objetivo é continuar evoluindo como desenvolvedora, construindo projetos que unam criatividade, tecnologia e propósito.**
 
 <br>
+
 <div align="center">
 
 <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO%20DE%20SISTEMAS-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
+
 <img src="https://img.shields.io/badge/STATUS-EM%20APRENDIZADO-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
 
 </div>
@@ -43,6 +49,7 @@ Atualmente, estou construindo minha trajetória na área de TI por meio dos estu
 <!-- ==================== PROJETOS ==================== -->
 
 <a id="projetos"></a>
+
 ## 02. Projetos em destaque
 
 Projetos que representam minha evolução e meus aprendizados na programação.
@@ -64,6 +71,7 @@ Uma plataforma voltada à conscientização ambiental, com informações sobre d
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 02. SmartCoffee
@@ -80,6 +88,7 @@ Projeto acadêmico que busca modernizar e otimizar processos de uma cafeteria po
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -91,9 +100,10 @@ Novo projeto acadêmico em desenvolvimento. Em breve, mais informações sobre e
 
 <br>
 
-<img src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-142B4A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-142B4A?style=for-the-badge"/>
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 04. Próximos projetos
@@ -104,7 +114,7 @@ Espaço reservado para projetos futuros, experimentos e novas soluções desenvo
 
 <br>
 
-<img src="https://img.shields.io/badge/EM%20BREVE-142B4A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/EM%20BREVE-142B4A?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -135,6 +145,7 @@ Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 <img src="https://img.shields.io/badge/JAVA-0B1930?style=for-the-badge&logo=openjdk&logoColor=A9C8EB"/>
 
 <br><br>
+
 ### Ferramentas
 
 <img src="https://img.shields.io/badge/GIT-0B1930?style=for-the-badge&logo=git&logoColor=A9C8EB"/>
@@ -148,6 +159,7 @@ Ferramentas e linguagens que fazem parte dos meus estudos e projetos.
 <!-- ==================== JORNADA ==================== -->
 
 <a id="jornada"></a>
+
 ## 04. Minha jornada
 
 Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou construindo minha base na programação e buscando ampliar meus conhecimentos continuamente.
@@ -166,22 +178,55 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 
 ---
 
-<!-- ==================== GITHUB ==================== -->
+<!-- ==================== ÁREAS DE INTERESSE ==================== -->
 
-## 05. Meu GitHub
+<a id="areas"></a>
+
+## 05. Áreas que quero explorar
+
+Conhecimentos e áreas da tecnologia que despertam meu interesse e que quero aprofundar ao longo da minha jornada.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. Front-end
+
+Desenvolvimento de interfaces, experiências visuais e páginas responsivas.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 02. Back-end
+
+Lógica de programação, regras de negócio e funcionamento das aplicações.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 03. Banco de Dados
+
+Organização, armazenamento e gerenciamento de informações.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 04. UI/UX Design
+
+Criação de interfaces intuitivas, acessíveis e agradáveis de utilizar.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<!-- Resumo do perfil e contribuições -->
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=larissaaramires&theme=github_dark"/>
-
-<br><br>
-
-<!-- Estatísticas -->
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=larissaaramires&theme=github_dark"/>
-
-<!-- Linguagens mais utilizadas -->
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=larissaaramires&theme=github_dark"/>
+<img src="https://img.shields.io/badge/ALWAYS%20LEARNING-0B1930?style=for-the-badge&labelColor=142B4A&color=315B87"/>
 
 </div>
 
@@ -190,6 +235,7 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo. Estou const
 <!-- ==================== CONTATO ==================== -->
 
 <a id="contato"></a>
+
 ## 06. Contato
 
 <div align="center">
@@ -207,6 +253,7 @@ Estou sempre aberta a aprender, compartilhar ideias e conhecer novas oportunidad
 **Transformando curiosidade em conhecimento e ideias em projetos.**
 
 <br>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1930&height=85&section=footer&text=SEMPRE%20APRENDENDO.%20SEMPRE%20EVOLUINDO.&fontSize=16&fontColor=F4F7FB"/>
 
 </div>
